@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Playlist Copy",
+  "version": "1.0",
+  "description": "Extracts YouTube playlist URLs to a text box.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "icons": {
+    "32": "icon-32.png",
+    "48": "icon-48.png",
+    "96": "icon-96.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Grab URLs",
+    "default_icon": {
+      "32": "icon-32.png",
+      "48": "icon-48.png",
+      "96": "icon-96.png"
+    }
+  }
+}
